@@ -1,16 +1,4 @@
-# main links links
+# main links
 main:
-  - title: "Projects"
-    url: /projects/
-
-  - title: "Publications"
-    url: /publications/
-        
-#  - title: "Posts"
-#    url: /year-archive/
-    
-  - title: "CV"
-    url: /cv/
-
-  - title: "Terminal"
-    url: /terminal/
+  - title: "Home"
+    url: /
