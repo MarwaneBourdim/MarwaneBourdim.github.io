@@ -62,8 +62,8 @@
   }
   #theme svg { width: 16px; height: 16px; }
 
-  .intro { display: grid; grid-template-columns: 1fr 174px; gap: 30px; align-items: center; margin-top: 36px; }
-  .intro p { font-size: 14px; }
+  .intro { display: grid; grid-template-columns: 1fr 174px; gap: 52px; align-items: center; margin-top: 36px; }
+  .intro p { font-size: 13px; }
   canvas { display: block; width: 174px; height: 164px; }
 
   /* two columns; the one you point at widens */
@@ -79,6 +79,11 @@
   li:first-child { border-top: 0; }
   li > span { color: var(--muted); font-size: 11px; padding-top: 1px; }
   li small { display: block; color: var(--muted); font-size: 12px; }
+
+  li small a, li .links a { text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--soft); }
+  li small a:hover, li .links a:hover { color: var(--accent); text-decoration-color: currentColor; }
+  li small b { font-weight: 500; color: var(--fg); }
+  li .links { display: flex; gap: 12px; margin-top: 3px; font-size: 12px; }
 
   section ul::-webkit-scrollbar { width: 2px; }
   section ul::-webkit-scrollbar-thumb { background: var(--soft); }
@@ -143,9 +148,9 @@
     <section tabindex="0">
       <h2>papers</h2>
       <ul>
-        <li><span>&rsquo;26</span><div><a href="https://openreview.net/forum?id=hYwOhbmMej" target="_blank" rel="noopener">Locality-Controlled OOD Guidance for Robust Regulatory DNA Sequence Design</a><small>NeurIPS</small></div></li>
-        <li><span>&rsquo;26</span><div><a href="https://doi.org/10.1101/2026.02.10.705126" target="_blank" rel="noopener">X-CODE: a dual RNA barcoding system for multi-platform clonal tracking and spatial phenotyping</a><small>bioRxiv</small></div></li>
-        <li><span>&rsquo;26</span><div><a href="https://doi.org/10.1101/2026.09.01.743331" target="_blank" rel="noopener">A COJEC-chemotherapy resistant model of Th-ALK(F1174L)/MYCN neuroblastoma</a><small>bioRxiv</small></div></li>
+        <li><span>&rsquo;26</span><div><a href="https://openreview.net/forum?id=hYwOhbmMej" target="_blank" rel="noopener">Locality-Controlled OOD Guidance for Robust Regulatory DNA Sequence Design</a><small>NeurIPS &middot; Jeong, <b>Bourdim</b>, Lotfollahi</small><div class="links"><a href="https://openreview.net/forum?id=hYwOhbmMej" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Lotfollahi-lab/LocoGen" target="_blank" rel="noopener">Code</a></div></div></li>
+        <li><span>&rsquo;26</span><div><a href="https://doi.org/10.64898/2026.02.10.705126" target="_blank" rel="noopener">X-CODE: a dual RNA barcoding system for multi-platform clonal tracking and spatial phenotyping</a><small>bioRxiv</small><div class="links"><a href="https://doi.org/10.64898/2026.02.10.705126" target="_blank" rel="noopener">Preprint</a></div></div></li>
+        <li><span>&rsquo;26</span><div><a href="https://doi.org/10.64898/2026.09.01.743331" target="_blank" rel="noopener">A COJEC-chemotherapy resistant model of Th-ALK(F1174L)/MYCN neuroblastoma</a><small>bioRxiv</small><div class="links"><a href="https://doi.org/10.64898/2026.09.01.743331" target="_blank" rel="noopener">Preprint</a></div></div></li>
       </ul>
     </section>
   </div>
